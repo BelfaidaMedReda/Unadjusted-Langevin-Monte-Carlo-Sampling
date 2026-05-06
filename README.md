@@ -44,8 +44,8 @@ The notebook uses feature matrix orientation `(N, d)` in most sections (rows as 
 
 This notebook is inspired by the following works and teaching resources:
 
-1. Tim Tsz-Kit Lau and Han Liu, _Bregman Proximal Langevin Monte Carlo via Bregman-Moreau Envelopes_, Proceedings of ICML 2022.
+1. Tim Tsz-Kit Lau & Han Liu — [Bregman Proximal Langevin Monte Carlo via Bregman–Moreau Envelopes](https://proceedings.mlr.press/v162/lau22a/lau22a.pdf) 
 2. Tim Lau's public tutorial notebook repository: https://github.com/timlautk/bregman_prox_langevin_mc/blob/main/notebook/sampling_bayesian_logistic_reg.ipynb
-3. Anna Korba (ENSAE/CREST), _Sampling: From MCMC to Generative Modeling_ course materials.
+3. Anna Korba (ENSAE/CREST), [Sampling: From MCMC to Generative Modeling](https://akorba.github.io/Teaching.html)
 
 If you use this notebook in a report, project, or publication, please cite the paper above and acknowledge the course inspiration.
